@@ -1,0 +1,39 @@
+@startuml
+title Order states
+hide empty description
+skinparam backgroundColor white
+
+state "Sale mode" as Mode <<choice>>
+state Held
+state Booked
+state Paid
+state Cancelled
+state Expired
+
+[*] --> Mode
+Mode --> Held : [eligible card checkout]\n/ hold the tickets
+Mode --> Booked : [valid booking, now < cutoff]\n/ reserve tickets and issue a code
+Mode --> Paid : [valid walk-up cash] / issue paid tickets
+
+Held : Decline [before holdEnd] / keep the tickets
+Booked : Decline [through cutoff] / keep the tickets
+
+Held --> Paid : Verified card [before holdEnd]\n/ record payment and issue tickets
+Booked --> Paid : Payment [now <= cutoff and\n(verified card or cashier with valid code and amount)]\n/ record payment and issue tickets
+Held --> Cancelled : Cancel [customer owns an active order]\n/ release tickets
+Booked --> Cancelled : Cancel [customer owns an active order]\n/ release tickets
+Held --> Expired : Deadline [now >= holdEnd]\n/ release tickets
+Booked --> Expired : Deadline [now > cutoff]\n/ release tickets
+
+Paid --> [*]
+Cancelled --> [*]
+Expired --> [*]
+
+legend bottom
+  A walk-up sale needs an authorised cashier, a registered buyer,
+  the correct amount and available tickets for a future session.
+  Payment saves a courier request when needed. Refund any separate
+  charge that arrives after another payment, cancellation or expiry.
+endlegend
+
+@enduml

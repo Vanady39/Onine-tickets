@@ -1,0 +1,105 @@
+@startuml
+title Card purchase and optional courier delivery
+skinparam backgroundColor white
+hide footbox
+autonumber
+
+actor Customer
+boundary CheckoutPage as Page
+control CheckoutController as Controller
+control CheckoutService as Checkout
+database OrderRepository as Orders
+participant PaymentGateway as Payments
+participant "Hosted payment provider" as Provider
+control FulfilmentWorker as Worker
+participant CourierGateway as Courier
+
+Customer -> Page : Confirm basket and delivery choice
+Page -> Controller : confirm(request)
+Controller -> Checkout : confirmCardPurchase(request)
+Checkout -> Orders : placeHeldOrder(request, now)
+
+alt Seat unavailable or request invalid
+  Orders --> Checkout : Booking conflict or validation error
+  Checkout --> Controller : Checkout cannot continue
+  Controller --> Page : Ask the customer to review the basket
+else Tickets held
+  Orders --> Checkout : Order ID and ten-minute deadline
+  Checkout -> Orders : createAttempt(orderId)
+  Orders --> Checkout : Payment attempt
+
+  loop Create payment page, reusing the same key for retries
+    Checkout -> Payments : createHostedSession(attempt)
+    Payments --> Checkout : Payment URL or retryable error
+  end
+
+  break Provider cannot open the payment page
+    Checkout --> Controller : Hold remains open until its deadline
+    Controller --> Page : Show a temporary payment error
+  end
+
+  Checkout -> Orders : recordHostedSession(attemptId, reference)
+  Checkout --> Controller : Order ID and payment URL
+  Controller --> Page : Payment URL
+  Page --> Customer : Open the payment page
+
+  Customer -> Provider : Pay by card
+  Provider -> Controller : paymentResult(event)
+  Controller -> Checkout : handleProviderResult(event)
+  Checkout -> Payments : verify(event)
+  Payments --> Checkout : Signature check result
+
+  alt Invalid signature
+    Checkout --> Controller : Reject the result
+  else Valid signature
+    Checkout -> Orders : applyCardResult(event, now)
+    note right of Orders
+      Lock the order and check the amount,
+      attempt and deadline. Save the result
+      and any follow-up request together.
+    end note
+
+    alt Unknown attempt or wrong amount
+      Orders --> Checkout : Reject and flag for review
+    else Decline or duplicate result
+      Orders --> Checkout : Keep the valid hold or return the saved result
+    else Order expired, was cancelled or already has a different payment
+      Orders --> Checkout : Save one refund request for the charge
+    else Order can be paid
+      Orders --> Checkout : Mark paid, issue tickets and save any courier request
+    end
+
+    Checkout --> Controller : Recorded result
+  end
+
+  Controller --> Provider : Acknowledge or reject the result
+
+  par Worker processes follow-up requests
+    loop Check for pending requests
+      Worker -> Orders : pendingIntents()
+      Orders --> Worker : Saved courier or refund requests
+
+      alt Courier request
+        Worker -> Courier : dispatch(intent, key)
+        Courier --> Worker : Courier reference or retryable error
+      else Refund request
+        Worker -> Payments : refund(chargeId, key)
+        Payments --> Worker : Refund reference or retryable error
+      end
+
+      opt Provider accepts the request
+        Worker -> Orders : markIntentCompleted(key, result)
+      end
+    end
+  else Customer checks the order
+    Customer -> Page : showOrderStatus(orderId)
+    Page -> Controller : Request order details
+    Controller -> Checkout : getOrder(customerId, orderId)
+    Checkout -> Orders : getOwnedOrder(customerId, orderId)
+    Orders --> Checkout : Order or access denied
+    Checkout --> Controller : Order or access denied
+    Controller --> Page : Show status and any paid tickets
+  end
+end
+
+@enduml

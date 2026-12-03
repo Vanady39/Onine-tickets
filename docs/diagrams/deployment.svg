@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="826px" preserveAspectRatio="none" style="width:1158px;height:826px;background:#FFFFFF;" version="1.1" viewBox="0 0 1158 826" width="1158px" zoomAndPan="magnify">
+<title>Online Tickets pilot deployment</title>
+<defs/>
+<g>
+<text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="251.7813" x="446.4059" y="22.9951">Online Tickets pilot deployment</text>
+<g id="cluster_Client device">
+<polygon fill="none" points="847.238,53.2969,857.238,43.2969,1025.238,43.2969,1025.238,128.2969,1015.238,138.2969,847.238,138.2969,847.238,53.2969" style="stroke:#181818;stroke-width:1.0;"/>
+<line style="stroke:#181818;stroke-width:1.0;" x1="1015.238" x2="1025.238" y1="53.2969" y2="43.2969"/>
+<line style="stroke:#181818;stroke-width:1.0;" x1="847.238" x2="1015.238" y1="53.2969" y2="53.2969"/>
+<line style="stroke:#181818;stroke-width:1.0;" x1="1015.238" x2="1015.238" y1="53.2969" y2="138.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="102.1357" x="881.1701" y="69.292">Client device</text>
+</g>
+<g id="cluster_Pilot region">
+<polygon fill="none" points="183.238,197.2969,193.238,187.2969,635.238,187.2969,635.238,588.7969,625.238,598.7969,183.238,598.7969,183.238,197.2969" style="stroke:#181818;stroke-width:1.0;"/>
+<line style="stroke:#181818;stroke-width:1.0;" x1="625.238" x2="635.238" y1="197.2969" y2="187.2969"/>
+<line style="stroke:#181818;stroke-width:1.0;" x1="183.238" x2="625.238" y1="197.2969" y2="197.2969"/>
+<line style="stroke:#181818;stroke-width:1.0;" x1="625.238" x2="625.238" y1="197.2969" y2="598.7969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="91.8477" x="359.3142" y="213.292">Pilot region</text>
+</g>
+<g id="cluster_Public ingress">
+<polygon fill="none" points="425.238,245.2969,435.238,235.2969,611.238,235.2969,611.238,320.2969,601.238,330.2969,425.238,330.2969,425.238,245.2969" style="stroke:#181818;stroke-width:1.0;"/>
+<line style="stroke:#181818;stroke-width:1.0;" x1="601.238" x2="611.238" y1="245.2969" y2="235.2969"/>
+<line style="stroke:#181818;stroke-width:1.0;" x1="425.238" x2="601.238" y1="245.2969" y2="245.2969"/>
+<line style="stroke:#181818;stroke-width:1.0;" x1="601.238" x2="601.238" y1="245.2969" y2="330.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="110.8721" x="458.802" y="261.292">Public ingress</text>
+</g>
+<g id="cluster_Private application network">
+<polygon fill="none" points="213.238,389.2969,223.238,379.2969,578.238,379.2969,578.238,464.2969,568.238,474.2969,213.238,474.2969,213.238,389.2969" style="stroke:#181818;stroke-width:1.0;"/>
+<line style="stroke:#181818;stroke-width:1.0;" x1="568.238" x2="578.238" y1="389.2969" y2="379.2969"/>
+<line style="stroke:#181818;stroke-width:1.0;" x1="213.238" x2="568.238" y1="389.2969" y2="389.2969"/>
+<line style="stroke:#181818;stroke-width:1.0;" x1="568.238" x2="568.238" y1="389.2969" y2="474.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="219.3037" x="282.0861" y="405.292">Private application network</text>
+</g>
+<g id="elem_browser">
+<rect fill="#F1F1F1" height="39.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="87.0391" x="892.738" y="83.2969"/>
+<polygon fill="#F1F1F1" points="962.7771,88.2969,962.7771,102.2969,974.7771,102.2969,974.7771,94.2969,968.7771,88.2969,962.7771,88.2969" style="stroke:#181818;stroke-width:0.5;"/>
+<line style="stroke:#181818;stroke-width:0.5;" x1="968.7771" x2="968.7771" y1="88.2969" y2="94.2969"/>
+<line style="stroke:#181818;stroke-width:0.5;" x1="974.7771" x2="968.7771" y1="94.2969" y2="94.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="57.0391" x="902.738" y="109.292">Browser</text>
+</g>
+<g id="elem_db">
+<path d="M299.238,547.7969 C299.238,537.7969 376.3669,537.7969 376.3669,537.7969 C376.3669,537.7969 453.4958,537.7969 453.4958,547.7969 L453.4958,573.0938 C453.4958,583.0938 376.3669,583.0938 376.3669,583.0938 C376.3669,583.0938 299.238,583.0938 299.238,573.0938 L299.238,547.7969 " fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;"/>
+<path d="M299.238,547.7969 C299.238,557.7969 376.3669,557.7969 376.3669,557.7969 C376.3669,557.7969 453.4958,557.7969 453.4958,547.7969 " fill="none" style="stroke:#181818;stroke-width:0.5;"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="134.2578" x="309.238" y="574.792">Private PostgreSQL</text>
+</g>
+<g id="elem_ingress">
+<rect fill="#F1F1F1" height="39.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="121.7656" x="473.238" y="275.2969"/>
+<polygon fill="#F1F1F1" points="578.0036,280.2969,578.0036,294.2969,590.0036,294.2969,590.0036,286.2969,584.0036,280.2969,578.0036,280.2969" style="stroke:#181818;stroke-width:0.5;"/>
+<line style="stroke:#181818;stroke-width:0.5;" x1="584.0036" x2="584.0036" y1="280.2969" y2="286.2969"/>
+<line style="stroke:#181818;stroke-width:0.5;" x1="590.0036" x2="584.0036" y1="286.2969" y2="286.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="91.7656" x="483.238" y="301.292">TLS endpoint</text>
+</g>
+<g id="elem_service">
+<rect fill="#F1F1F1" height="39.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="144.0166" x="418.238" y="419.2969"/>
+<polygon fill="#F1F1F1" points="545.2546,424.2969,545.2546,438.2969,557.2546,438.2969,557.2546,430.2969,551.2546,424.2969,545.2546,424.2969" style="stroke:#181818;stroke-width:0.5;"/>
+<line style="stroke:#181818;stroke-width:0.5;" x1="551.2546" x2="551.2546" y1="424.2969" y2="430.2969"/>
+<line style="stroke:#181818;stroke-width:0.5;" x1="557.2546" x2="551.2546" y1="430.2969" y2="430.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="114.0166" x="428.238" y="445.292">Website and API</text>
+</g>
+<g id="elem_worker">
+<rect fill="#F1F1F1" height="39.2969" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="152.835" x="229.738" y="419.2969"/>
+<polygon fill="#F1F1F1" points="365.573,424.2969,365.573,438.2969,377.573,438.2969,377.573,430.2969,371.573,424.2969,365.573,424.2969" style="stroke:#181818;stroke-width:0.5;"/>
+<line style="stroke:#181818;stroke-width:0.5;" x1="371.573" x2="371.573" y1="424.2969" y2="430.2969"/>
+<line style="stroke:#181818;stroke-width:0.5;" x1="377.573" x2="371.573" y1="430.2969" y2="430.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="122.835" x="239.738" y="445.292">Fulfilment worker</text>
+</g>
+<g id="elem_backups">
+<rect fill="#F1F1F1" height="52.5938" rx="35" ry="35" style="stroke:#181818;stroke-width:0.5;" width="265.5811" x="243.238" y="661.7969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="134.1074" x="253.238" y="684.792">Encrypted backups</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="245.5811" x="253.238" y="701.0889">stored separately from PostgreSQL</text>
+</g>
+<g id="elem_pay">
+<path d="M773.8511,545.6134 C778.2261,540.3834 783.382,539.9432 787.0074,546.4534 C790.9182,538.0743 796.2709,538.991 802.0248,544.4538 C805.9648,538.1775 811.1688,539.1769 814.1602,545.3766 C818.334,537.3883 825.456,538.6119 829.5146,545.4955 C832.2897,538.7407 837.5712,537.4607 842.8205,542.7657 C847.9178,535.9164 852.079,537.0428 856.6131,543.3559 C860.1088,535.0131 867.1454,534.8991 871.5424,542.5127 C874.7054,536.9345 880.7647,537.721 883.7099,542.7623 C888.9274,535.4149 895.5601,537.8825 899.1354,544.5676 C902.9979,539.9885 908.0095,539.415 910.804,545.7132 C916.347,537.2002 921.1789,537.6743 926.801,545.6364 C930.722,539.2761 936.498,539.7333 940.0206,546.0519 C943.4161,539.8465 949.4256,539.5766 953.1767,545.6716 C958.3323,538.8698 962.2239,540.8316 966.2796,546.8001 C975.277,548.9346 977.0652,554.7779 970.8758,561.6218 C978.0774,567.5246 975.9019,573.8241 968.1621,577.1088 C965.765,585.2013 959.2913,585.7153 954.4824,579.3984 C950.6574,587.6802 944.6582,588.5416 939.3944,580.7488 C936.7937,587.6722 931.0082,588.4335 926.7681,582.3388 C922.2313,590.0762 915.0179,589.7 910.9764,581.8374 C908.1405,588.5494 902.4433,589.7438 897.345,584.3942 C894.5286,590.3883 890.0705,590.7195 885.6804,586.1284 C881.3842,594.5685 875.3209,592.6903 870.4273,586.7626 C866.7789,592.8301 861.4106,592.973 857.7344,586.7915 C852.4014,593.0247 846.156,592.192 843.0767,584.4309 C838.1907,592.1982 832.3212,590.0794 828.0159,583.8079 C823.0879,588.8501 819.7624,587.1374 816.7611,581.7322 C811.6956,587.7406 805.9353,587.699 802.8788,579.736 C797.5283,586.6412 791.1752,585.6707 788.228,577.4137 C782.7687,584.4749 778.253,582.7057 774.1511,576.0233 C762.582,577.0104 758.5631,571.4195 762.3665,560.6345 C759.2728,551.4724 763.0513,544.1531 773.8511,545.6134 " fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="179.2793" x="779.738" y="565.292">Hosted payment provider</text>
+</g>
+<g id="elem_courier">
+<path d="M19.4157,547.3799 C22.7482,541.0447 27.0946,540.6791 31.6472,546.1117 C33.9411,539.5961 38.8839,540.3194 42.7905,544.4186 C46.3123,538.7982 50.1284,538.6913 54.3526,543.6509 C58.8959,537.683 64.3276,537.8911 68.2639,544.3313 C71.341,539.248 74.7129,539.1126 78.3069,543.8001 C81.8366,537.4803 87.7391,537.0437 91.9334,543.0664 C96.8746,538.8511 101.4559,537.8633 104.2269,545.3469 C106.7109,540.344 110.9695,539.7886 114.2488,544.5289 C117.9599,537.6375 124.6649,538.0376 127.8245,545.0666 C131.573,540.1658 137.4034,539.6459 139.8681,546.3939 C150.4726,545.8783 152.2572,553.1458 148.6232,561.1044 C153.9801,570.0365 149.4861,576.5552 139.6772,576.8958 C136.8417,583.6876 130.2177,584.7574 126.2506,578.0188 C124.3766,583.9154 119.796,583.8757 115.8081,580.3655 C111.8604,586.8042 106.381,587.3327 102.5448,580.2561 C100.4393,586.0356 95.307,587.0199 90.9048,582.9781 C87.2634,590.2394 83.1786,589.3918 78.167,584.4028 C74.3249,589.9046 70.2573,589.141 67.3737,583.4763 C62.6057,588.5514 58.1165,587.8491 55.0877,581.5908 C51.1729,586.171 46.1213,587.0563 43.1003,580.6183 C38.513,584.9944 33.887,583.8042 31.1927,578.33 C26.1452,584.1714 22.5284,583.7714 19.2988,576.6606 C9.2457,576.48 7.0584,569.634 11.1603,561.735 C6,552.4526 9.3481,547.905 19.4157,547.3799 " fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="105.8271" x="25.238" y="565.292">Courier service</text>
+</g>
+<g id="link_browser_ingress">
+<path d="M896.958,122.3569 C820.108,158.6869 656.0827,236.2132 579.1027,272.5932 " fill="none" id="browser-to-ingress" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="573.678,275.1569,583.5242,274.9279,578.1986,273.0205,580.106,267.6949,573.678,275.1569" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="41.7485" x="829.238" y="167.3638">HTTPS</text>
+</g>
+<g id="link_ingress_service">
+<path d="M528.488,314.3569 C520.058,341.5769 506.2049,386.276 497.7649,413.496 " fill="none" id="ingress-to-service" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="495.988,419.2269,502.474,411.8152,497.4688,414.4512,494.8328,409.446,495.988,419.2269" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="110.6777" x="519.238" y="359.3638">forward requests</text>
+</g>
+<g id="link_service_db">
+<path d="M477.558,458.4269 C467.598,472.4869 452.988,491.9269 438.238,507.2969 C427.928,518.0469 420.1866,525.0257 409.1966,533.9457 " fill="none" id="service-to-db" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="404.538,537.7269,414.0467,535.1609,408.4202,534.5759,409.0052,528.9494,404.538,537.7269" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="140.7656" x="453.238" y="503.3638">read and write orders</text>
+</g>
+<g id="link_worker_db">
+<path d="M261.648,458.3769 C238.598,470.7669 217.828,488.2469 231.238,507.2969 C246.938,529.6069 267.375,540.7521 293.225,548.0721 " fill="none" id="worker-to-db" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="298.998,549.7069,291.4283,543.4061,294.1872,548.3446,289.2487,551.1034,298.998,549.7069" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="201.2905" x="232.238" y="503.3638">read requests and save results</text>
+</g>
+<g id="link_db_backups">
+<path d="M376.238,582.9569 C376.238,604.7669 376.238,632.4169 376.238,655.5769 " fill="none" id="db-to-backups" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="376.238,661.5769,380.238,652.5769,376.238,656.5769,372.238,652.5769,376.238,661.5769" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="152.8071" x="377.238" y="627.8638">daily encrypted backup</text>
+</g>
+<g id="link_browser_pay">
+<path d="M948.968,122.2969 C986.988,180.0269 1092.538,360.2569 1018.238,482.2969 C1002.568,508.0369 980.7113,523.1566 953.6813,534.8966 " fill="none" id="browser-to-pay" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+<polygon fill="#181818" points="948.178,537.2869,958.0265,537.3704,952.7641,535.295,954.8395,530.0326,948.178,537.2869" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="106.355" x="1044.238" y="359.3638">hosted payment</text>
+</g>
+<g id="link_service_pay">
+<path d="M562.518,445.3669 C618.828,451.5269 698.108,464.2869 763.238,490.2969 C791.988,501.7769 816.4387,517.9327 836.8987,533.3727 " fill="none" id="service-to-pay" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="841.688,536.9869,836.9135,528.3727,837.6969,533.975,832.0946,534.7584,841.688,536.9869" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="110.1636" x="798.238" y="503.3638">payment session</text>
+</g>
+<g id="link_pay_ingress">
+<path d="M898.758,537.2369 C912.938,523.8369 924.948,506.2969 915.238,490.2969 C845.568,375.5569 690.2111,327.1511 601.4511,307.8611 " fill="none" id="pay-to-ingress" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="595.588,306.5869,603.5332,312.407,600.4739,307.6487,605.2322,304.5894,595.588,306.5869" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="100.4897" x="909.238" y="443.3638">signed callback</text>
+</g>
+<g id="link_worker_pay">
+<path d="M339.058,458.4369 C356.618,467.4169 378.968,477.3069 400.238,482.2969 C447.868,493.4769 572.988,477.6069 620.238,490.2969 C635.788,494.4769 637.178,501.5969 652.238,507.2969 C688.018,520.8369 722.6261,530.342 758.8461,538.542 " fill="none" id="worker-to-pay" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="764.698,539.8669,756.8034,533.9783,759.8214,538.7628,755.0369,541.7809,764.698,539.8669" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="101.7148" x="653.238" y="503.3638">refund with key</text>
+</g>
+<g id="link_worker_courier">
+<path d="M229.698,445.6669 C167.728,452.1969 87.508,465.3069 67.238,490.2969 C56.698,503.2969 58.4806,516.7697 64.4206,531.5497 " fill="none" id="worker-to-courier" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="66.658,537.1169,67.0133,527.2744,64.7935,532.4775,59.5904,530.2577,66.658,537.1169" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="114.4038" x="68.238" y="503.3638">dispatch with key</text>
+</g>
+<rect fill="none" height="75.1875" id="_legend" rx="7.5" ry="7.5" style="stroke:#000000;stroke-width:1.0;" width="457.2412" x="343.6759" y="731.3906"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="447.2412" x="348.6759" y="749.3857">Node = deployment location   Artifact = software running there</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="428.8184" x="348.6759" y="765.6826">Cylinder = transactional data   Storage = backup destination</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="384.6035" x="348.6759" y="781.9795">Cloud = external provider   Solid arrow = network flow</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="247.6934" x="348.6759" y="798.2764">Dotted arrow = browser navigation</text>
+</g></svg>

@@ -1,7 +1,7 @@
 # Project 3 — Online Tickets (original high-level requirements)
 
 Source: "High-level requirements for software systems for the 'Software Systems Architecture'
-course", item 3.
+course", item 3. [Official project list](https://docs.google.com/document/d/1dPjN_LI-rvlcVMF48XGxjlYIhWf5UjDMu5JDAo6cgiA/edit?tab=t.0#heading=h.glk14e85xnwp).
 
 > An online ticket booking and sales system. Sale of tickets for concerts, cinema, theatre and
 > exhibitions. The system allows users to view the programme of events and information about each

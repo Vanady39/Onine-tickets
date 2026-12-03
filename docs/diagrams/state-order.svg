@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="632px" preserveAspectRatio="none" style="width:1707px;height:632px;background:#FFFFFF;" version="1.1" viewBox="0 0 1707 632" width="1707px" zoomAndPan="magnify">
+<title>Order states</title>
+<defs/>
+<g>
+<text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="99.0938" x="797.1264" y="22.9951">Order states</text>
+<g id="elem_Mode">
+<polygon fill="#F1F1F1" points="457.81,124.2969,469.81,136.2969,457.81,148.2969,445.81,136.2969,457.81,124.2969" style="stroke:#181818;stroke-width:0.5;"/>
+</g>
+<g id="Held">
+<rect fill="#F1F1F1" height="50.2656" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="277.707" x="318.81" y="240.2969"/>
+<line style="stroke:#181818;stroke-width:0.5;" x1="318.81" x2="596.517" y1="266.5938" y2="266.5938"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="31.917" x="441.705" y="258.292">Held</text>
+<text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="257.707" x="323.81" y="282.7324">Decline [before holdEnd] / keep the tickets</text>
+</g>
+<g id="Booked">
+<rect fill="#F1F1F1" height="50.2656" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="272.2344" x="882.81" y="240.2969"/>
+<line style="stroke:#181818;stroke-width:0.5;" x1="882.81" x2="1155.0444" y1="266.5938" y2="266.5938"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="52.3428" x="992.7558" y="258.292">Booked</text>
+<text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="252.2344" x="887.81" y="282.7324">Decline [through cutoff] / keep the tickets</text>
+</g>
+<rect fill="#F1F1F1" height="40" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="50" x="305.81" y="397.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="29.7979" x="315.9111" y="422.1436">Paid</text>
+<rect fill="#F1F1F1" height="40" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="78.8174" x="475.31" y="397.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="68.8174" x="480.31" y="422.1436">Cancelled</text>
+<rect fill="#F1F1F1" height="40" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="63.1631" x="1015.31" y="397.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="53.1631" x="1020.31" y="422.1436">Expired</text>
+<ellipse cx="457.81" cy="53.2969" fill="#222222" rx="10" ry="10" style="stroke:#222222;stroke-width:1.0;"/>
+<ellipse cx="514.81" cy="509.2969" fill="none" rx="11" ry="11" style="stroke:#222222;stroke-width:1.0;"/>
+<ellipse cx="514.81" cy="509.2969" fill="#222222" rx="6" ry="6" style="stroke:#222222;stroke-width:1.0;"/>
+<g id="link_*start*_Mode">
+<path d="M457.81,63.5869 C457.81,78.5469 457.81,101.9269 457.81,118.0469 " fill="none" id="*start*-to-Mode" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="457.81,124.0469,461.81,115.0469,457.81,119.0469,453.81,115.0469,457.81,124.0469" style="stroke:#181818;stroke-width:1.0;"/>
+</g>
+<g id="link_Mode_Held">
+<path d="M457.81,148.5669 C457.81,168.9669 457.81,206.4269 457.81,233.9069 " fill="none" id="Mode-to-Held" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="457.81,239.9069,461.81,230.9069,457.81,234.9069,453.81,230.9069,457.81,239.9069" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="153.4165" x="458.81" y="191.3638">[eligible card checkout]</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="109.4209" x="480.8078" y="206.4966">/ hold the tickets</text>
+</g>
+<g id="link_Mode_Booked">
+<path d="M467.08,139.3969 C518.04,150.9369 761.298,206.0023 906.778,238.9323 " fill="none" id="Mode-to-Booked" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="912.63,240.2569,904.7351,234.3686,907.7534,239.153,902.969,242.1713,912.63,240.2569" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="189.0396" x="787.6635" y="191.3638">[valid booking, now &lt; cutoff]</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="218.7466" x="772.81" y="206.4966">/ reserve tickets and issue a code</text>
+</g>
+<g id="link_Mode_Paid">
+<path d="M447.46,138.1869 C388.47,143.4969 95.4,173.0569 42.81,240.2969 C6,287.3469 38.36,332.3469 86.81,367.2969 C121.76,392.5069 244.4518,407.5703 299.5318,413.2603 " fill="none" id="Mode-to-Paid" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="305.5,413.8769,296.9587,408.9732,300.5265,413.3631,296.1366,416.9309,305.5,413.8769" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="256.2295" x="43.81" y="269.8638">[valid walk-up cash] / issue paid tickets</text>
+</g>
+<g id="link_Held_Paid">
+<path d="M318.56,286.5569 C220.62,300.9769 106.64,318.1569 104.81,320.2969 C91.2,336.1469 91.69,351.0369 104.81,367.2969 C129.82,398.3169 245.9366,410.2403 299.5266,414.2403 " fill="none" id="Held-to-Paid" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="305.51,414.6869,296.8327,410.0281,300.5239,414.3147,296.2372,418.0059,305.51,414.6869" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="196.4219" x="120.6476" y="340.8638">Verified card [before holdEnd]</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="226.0972" x="105.81" y="355.9966">/ record payment and issue tickets</text>
+</g>
+<g id="link_Booked_Paid">
+<path d="M882.75,274.5969 C793.17,282.2069 685.54,296.0869 646.81,320.2969 C625.38,333.6869 636.06,353.6169 614.81,367.2969 C603.87,374.3369 429.152,401.386 361.792,411.616 " fill="none" id="Booked-to-Paid" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="355.86,412.5169,365.3586,415.1202,360.8033,411.7661,364.1574,407.2109,355.86,412.5169" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="189.7568" x="728.4982" y="333.3638">Payment [now &lt;= cutoff and</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="351.1333" x="647.81" y="348.4966">(verified card or cashier with valid code and amount)]</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="226.0972" x="710.3281" y="363.6294">/ record payment and issue tickets</text>
+</g>
+<g id="link_Held_Cancelled">
+<path d="M381.42,290.3369 C368.45,297.8669 356.66,307.6469 348.81,320.2969 C337.79,338.0469 336.3,350.5669 348.81,367.2969 C363.96,387.5769 425.1707,401.3475 469.2907,409.1075 " fill="none" id="Held-to-Cancelled" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="475.2,410.1469,467.029,404.6483,470.2756,409.2808,465.6432,412.5274,475.2,410.1469" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="260.2729" x="349.81" y="340.8638">Cancel [customer owns an active order]</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="103.5874" x="428.1528" y="355.9966">/ release tickets</text>
+</g>
+<g id="link_Booked_Cancelled">
+<path d="M1154.86,287.3369 C1189.52,295.5869 1220.06,306.4669 1230.81,320.2969 C1243.63,336.7869 1245.06,352.0269 1230.81,367.2969 C1207.55,392.1969 707.2469,410.1229 560.3969,414.8729 " fill="none" id="Booked-to-Cancelled" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="554.4,415.0669,563.5246,418.7738,559.3974,414.9052,563.266,410.778,554.4,415.0669" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="260.2729" x="1241.81" y="340.8638">Cancel [customer owns an active order]</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="103.5874" x="1320.1528" y="355.9966">/ release tickets</text>
+</g>
+<g id="link_Held_Expired">
+<path d="M596.99,272.5269 C749.08,280.4869 975.54,296.2069 1007.81,320.2969 C1032.31,338.5969 1040.5698,368.9948 1043.9598,391.3348 " fill="none" id="Held-to-Expired" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="1044.86,397.2669,1047.4645,387.7686,1044.1099,392.3235,1039.555,388.9689,1044.86,397.2669" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="181.6001" x="1037.81" y="340.8638">Deadline [now &gt;= holdEnd]</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="103.5874" x="1076.8163" y="355.9966">/ release tickets</text>
+</g>
+<g id="link_Booked_Expired">
+<path d="M1154.84,271.3369 C1298.54,278.0869 1507.85,292.5869 1532.81,320.2969 C1546.78,335.8169 1546.82,351.8069 1532.81,367.2969 C1502.31,401.0269 1187.7177,412.47 1084.5777,415.34 " fill="none" id="Booked-to-Expired" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="1078.58,415.5069,1087.6878,419.255,1083.5781,415.3678,1087.4653,411.2581,1078.58,415.5069" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="155.5366" x="1543.81" y="340.8638">Deadline [now &gt; cutoff]</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="103.5874" x="1569.7846" y="355.9966">/ release tickets</text>
+</g>
+<g id="link_Paid_*end*">
+<path d="M356,430.6269 C397.34,450.8469 472.3306,487.5199 499.8806,500.9999 " fill="none" id="Paid-to-*end*" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="505.27,503.6369,498.9438,496.0884,500.7788,501.4394,495.4278,503.2743,505.27,503.6369" style="stroke:#181818;stroke-width:1.0;"/>
+</g>
+<g id="link_Cancelled_*end*">
+<path d="M514.81,437.3869 C514.81,455.9569 514.81,477.4669 514.81,492.1669 " fill="none" id="Cancelled-to-*end*" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="514.81,498.1669,518.81,489.1669,514.81,493.1669,510.81,489.1669,514.81,498.1669" style="stroke:#181818;stroke-width:1.0;"/>
+</g>
+<g id="link_Expired_*end*">
+<path d="M1015.12,423.6569 C912,441.1069 594.8858,494.7455 531.5558,505.4655 " fill="none" id="Expired-to-*end*" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="525.64,506.4669,535.1814,508.9087,530.5699,505.6324,533.8462,501.0209,525.64,506.4669" style="stroke:#181818;stroke-width:1.0;"/>
+</g>
+<rect fill="none" height="75.1875" id="_legend" rx="7.5" ry="7.5" style="stroke:#000000;stroke-width:1.0;" width="495.4883" x="598.9292" y="537.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="447.7881" x="603.9292" y="555.292">A walk-up sale needs an authorised cashier, a registered buyer,</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="429.3652" x="603.9292" y="571.5889">the correct amount and available tickets for a future session.</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="485.4883" x="603.9292" y="587.8857">Payment saves a courier request when needed. Refund any separate</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="462.6631" x="603.9292" y="604.1826">charge that arrives after another payment, cancellation or expiry.</text>
+</g></svg>

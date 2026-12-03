@@ -1,0 +1,42 @@
+@startuml
+skinparam backgroundColor white
+title Online Tickets pilot deployment
+skinparam shadowing false
+
+node "Client device" {
+  artifact "Browser" as browser
+}
+node "Pilot region" {
+  node "Public ingress" {
+    artifact "TLS endpoint" as ingress
+  }
+  node "Private application network" {
+    artifact "Website and API" as service
+    artifact "Fulfilment worker" as worker
+  }
+  database "Private PostgreSQL" as db
+}
+storage "Encrypted backups\nstored separately from PostgreSQL" as backups
+cloud "Hosted payment provider" as pay
+cloud "Courier service" as courier
+
+browser --> ingress : HTTPS
+ingress --> service : forward requests
+service --> db : read and write orders
+worker --> db : read requests and save results
+db --> backups : daily encrypted backup
+
+browser ..> pay : hosted payment
+service --> pay : payment session
+pay --> ingress : signed callback
+worker --> pay : refund with key
+worker --> courier : dispatch with key
+
+legend bottom
+  Node = deployment location   Artifact = software running there
+  Cylinder = transactional data   Storage = backup destination
+  Cloud = external provider   Solid arrow = network flow
+  Dotted arrow = browser navigation
+endlegend
+
+@enduml

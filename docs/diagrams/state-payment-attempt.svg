@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="716px" preserveAspectRatio="none" style="width:1643px;height:716px;background:#FFFFFF;" version="1.1" viewBox="0 0 1643 716" width="1643px" zoomAndPan="magnify">
+<title>Payment attempt states</title>
+<defs/>
+<g>
+<text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="191.9463" x="718.6014" y="22.9951">Payment attempt states</text>
+<rect fill="#F1F1F1" height="40" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="65.7129" x="885.59" y="141.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="55.7129" x="890.59" y="166.1436">Created</text>
+<rect fill="#F1F1F1" height="40" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="115" x="563.09" y="281.7969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="105" x="568.09" y="306.6436">Awaiting result</text>
+<rect fill="#F1F1F1" height="40" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="71.2432" x="441.09" y="501.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="61.2432" x="446.09" y="526.1436">Declined</text>
+<rect fill="#F1F1F1" height="40" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="62.6299" x="10.09" y="430.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="52.6299" x="15.09" y="455.1436">Applied</text>
+<rect fill="#F1F1F1" height="40" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="121.2617" x="764.09" y="430.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="111.2617" x="769.09" y="455.1436">Refund pending</text>
+<rect fill="#F1F1F1" height="40" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="77.4023" x="756.09" y="571.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="67.4023" x="761.09" y="596.1436">Refunded</text>
+<rect fill="#F1F1F1" height="40" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="166.96" x="1212.09" y="359.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="156.96" x="1217.09" y="384.1436">Closed without charge</text>
+<ellipse cx="918.59" cy="53.2969" fill="#222222" rx="10" ry="10" style="stroke:#222222;stroke-width:1.0;"/>
+<ellipse cx="659.59" cy="699.2969" fill="none" rx="11" ry="11" style="stroke:#222222;stroke-width:1.0;"/>
+<ellipse cx="659.59" cy="699.2969" fill="#222222" rx="6" ry="6" style="stroke:#222222;stroke-width:1.0;"/>
+<g id="elem_GMN24">
+<path d="M713.09,274.2969 L713.09,297.7969 L678.35,301.7969 L713.09,305.7969 L713.09,329.6953 A0,0 0 0 0 713.09,329.6953 L1085.9596,329.6953 A0,0 0 0 0 1085.9596,329.6953 L1085.9596,284.2969 L1075.9596,274.2969 L713.09,274.2969 A0,0 0 0 0 713.09,274.2969 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/>
+<path d="M1075.9596,274.2969 L1075.9596,284.2969 L1085.9596,284.2969 L1075.9596,274.2969 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="308.8389" x="719.09" y="291.3638">Check late charges even after the order closes.</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="300.7266" x="719.09" y="306.4966">Ignore invalid results. Check with the provider</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="351.8696" x="719.09" y="321.6294">before closing an attempt with an uncertain outcome.</text>
+</g>
+<g id="elem_GMN27">
+<path d="M108.09,430.2969 L108.09,446.2969 L73.32,450.2969 L108.09,454.2969 L108.09,470.5625 A0,0 0 0 0 108.09,470.5625 L396.9611,470.5625 A0,0 0 0 0 396.9611,470.5625 L396.9611,440.2969 L386.9611,430.2969 L108.09,430.2969 A0,0 0 0 0 108.09,430.2969 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/>
+<path d="M386.9611,430.2969 L386.9611,440.2969 L396.9611,440.2969 L386.9611,430.2969 " fill="#FEFFDD" style="stroke:#181818;stroke-width:0.5;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="267.8711" x="114.09" y="447.3638">Duplicate events return the saved result.</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="264.6147" x="114.09" y="462.4966">A new checkout attempt gets its own ID.</text>
+</g>
+<g id="link_*start*_Created">
+<path d="M918.59,63.3369 C918.59,80.4569 918.59,111.9669 918.59,134.9869 " fill="none" id="*start*-to-Created" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="918.59,140.9869,922.59,131.9869,918.59,135.9869,914.59,131.9869,918.59,140.9869" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="196.1045" x="919.59" y="106.3638">/ save attempt ID and amount</text>
+</g>
+<g id="link_Created_Created">
+<path d="M951.83,150.9069 C969.97,149.0569 986.59,152.5169 986.59,161.2969 C986.59,170.0769 975.939,174.1456 957.799,172.2956 " fill="none" id="Created-to-Created" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="951.83,171.6869,960.3777,176.5794,956.8042,172.1942,961.1894,168.6206,951.83,171.6869" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="180.5908" x="1039.1945" y="158.3638">Timeout [order still eligible]</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="273.7998" x="992.59" y="173.4966">/ retry session creation with the same key</text>
+</g>
+<g id="link_Created_Awaiting">
+<path d="M885.56,177.6469 C830.85,203.0769 727.0111,251.3381 667.3011,279.0881 " fill="none" id="Created-to-Awaiting" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="661.86,281.6169,671.7075,281.4512,666.3942,279.5096,668.3358,274.1964,661.86,281.6169" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="152.0391" x="891.3725" y="225.3638">Hosted session created</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="321.604" x="806.59" y="240.4966">/ save the reference and return the payment URL</text>
+</g>
+<g id="link_Created_Closed">
+<path d="M951.74,164.0069 C996.4,167.5869 1077.15,178.5669 1136.59,212.2969 C1203.05,250.0169 1255.6555,319.2494 1279.6555,354.2294 " fill="none" id="Created-to-Closed" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="1283.05,359.1769,1281.2566,349.4927,1280.2213,355.054,1274.66,354.0187,1283.05,359.1769" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="453.5591" x="1181.59" y="225.3638">Order can no longer be paid [provider confirms no charge is possible]</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="162.3794" x="1327.1798" y="240.4966">/ retain attempt for audit</text>
+</g>
+<g id="link_Awaiting_Declined">
+<path d="M562.69,306.4669 C526.06,312.1369 481.3,325.9869 457.59,359.2969 C426.99,402.2869 448.8574,463.2469 464.1074,495.6869 " fill="none" id="Awaiting-to-Declined" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="466.66,501.1169,466.451,491.2702,464.5328,496.5919,459.2111,494.6737,466.66,501.1169" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="83.3257" x="579.1098" y="376.3638">Valid decline</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="324.3652" x="458.59" y="391.4966">/ close the attempt and keep any valid ticket hold</text>
+</g>
+<g id="link_Awaiting_Applied">
+<path d="M562.96,303.9369 C420.28,307.3569 59.48,319.8569 23.59,359.2969 C6,378.6269 15.4379,404.8754 26.5679,425.0154 " fill="none" id="Awaiting-to-Applied" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="29.47,430.2669,28.6178,420.455,27.0516,425.8907,21.6159,424.3244,29.47,430.2669" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="359.0742" x="43.268" y="376.3638">Verified payment [eligible order, no previous payment]</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="396.4302" x="24.59" y="391.4966">/ record payment, issue tickets and save any courier request</text>
+</g>
+<g id="link_Awaiting_Pending">
+<path d="M673.77,321.8569 C681.09,324.3969 688.51,326.9469 695.59,329.2969 C738,343.4169 759.22,328.4669 791.59,359.2969 C811.35,378.1269 818.4119,403.8391 821.5919,424.1491 " fill="none" id="Awaiting-to-Pending" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="822.52,430.0769,825.0797,420.5665,821.7466,425.1371,817.176,421.804,822.52,430.0769" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="374.6641" x="816.59" y="376.3638">Verified charge [order expired, cancelled or already paid]</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="264.437" x="871.7035" y="391.4966">/ save one refund request for the charge</text>
+</g>
+<g id="link_Pending_Pending">
+<path d="M885.21,437.1769 C904.67,437.3069 920.09,441.6869 920.09,450.2969 C920.09,458.9069 910.6699,463.2468 891.2099,463.3768 " fill="none" id="Pending-to-Pending" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="885.21,463.4169,894.2365,467.3567,890.2099,463.3835,894.1831,459.3568,885.21,463.4169" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="155.2573" x="979.696" y="447.3638">Retryable refund failure</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="262.4692" x="926.09" y="462.4966">/ keep the request and retry with its key</text>
+</g>
+<g id="link_Pending_Refunded">
+<path d="M820.48,470.3369 C814.77,496.8069 805.744,538.5915 800.014,565.1815 " fill="none" id="Pending-to-Refunded" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="798.75,571.0469,804.5562,563.0915,799.8033,566.1591,796.7357,561.4062,798.75,571.0469" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="161.2622" x="882.9638" y="518.3638">Provider confirms refund</text>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="298.0098" x="814.59" y="533.4966">/ save refund reference and close the request</text>
+</g>
+<g id="link_Closed_*end*">
+<path d="M1278.99,399.3869 C1249.85,431.9969 1186.38,498.9969 1121.59,541.2969 C1012.43,612.5769 976.86,618.8569 852.59,658.2969 C785.08,679.7269 706.5027,691.8295 676.6227,695.9895 " fill="none" id="Closed-to-*end*" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="670.68,696.8169,680.1456,699.5376,675.6322,696.1274,679.0424,691.614,670.68,696.8169" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="137.1221" x="1174.59" y="525.8638">Confirmed no charge</text>
+</g>
+<g id="link_Declined_*end*">
+<path d="M496.52,541.4669 C536.54,579.9569 620.7956,660.9876 647.4956,686.6676 " fill="none" id="Declined-to-*end*" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="651.82,690.8269,648.1062,681.7051,648.2163,687.3608,642.5605,687.471,651.82,690.8269" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="98.9663" x="569.59" y="595.8638">Attempt closed</text>
+</g>
+<g id="link_Applied_*end*">
+<path d="M71.67,470.5369 C124.08,503.3469 236.31,570.5169 338.59,611.2969 C456.05,658.1269 601.5642,687.3936 642.8742,695.1936 " fill="none" id="Applied-to-*end*" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="648.77,696.3069,640.6684,690.7065,643.8568,695.3792,639.1841,698.5676,648.77,696.3069" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="182.5903" x="339.59" y="595.8638">Attempt recorded as winner</text>
+</g>
+<g id="link_Refunded_*end*">
+<path d="M770.14,611.4969 C739.29,635.7169 692.5691,672.4015 672.5991,688.0815 " fill="none" id="Refunded-to-*end*" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="667.88,691.7869,677.429,689.3749,671.8126,688.6991,672.4885,683.0827,667.88,691.7869" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="111.1919" x="732.59" y="654.3638">Refund complete</text>
+</g>
+</g></svg>

@@ -1,0 +1,46 @@
+@startuml
+skinparam backgroundColor white
+title Online Tickets architecture map
+skinparam componentStyle rectangle
+skinparam shadowing false
+
+person "Guest or customer" as visitor
+person "Cashier or event manager" as staff
+cloud "Hosted payment provider" as provider
+cloud "Courier partner" as courier
+
+rectangle "Online Tickets" {
+  component "Browser interface\nProgramme, checkout and staff screens" as web
+  component "Web API\nSign-in checks and payment callbacks" as api
+  component "Catalogue\nEvents, sessions and prices" as catalogue
+  component "Accounts\nAccounts and roles" as accounts
+  component "Orders and inventory\nBookings, payments and history" as orders
+  component "Fulfilment worker\nCourier requests and refunds" as worker
+  database "PostgreSQL\nCatalogue, orders and pending requests" as db
+}
+
+visitor --> web : select and reserve
+staff --> web : maintain schedule, accept cash
+web --> api : HTTPS requests
+api --> catalogue : browse and update sessions
+api --> accounts : check identity and roles
+api --> orders : book, pay and view orders
+catalogue --> db : programme and pricing
+accounts --> db : identities and roles
+orders --> db : reserve tickets and record payments
+worker --> db : read pending requests and save results
+
+web ..> provider : open the payment page
+orders --> provider : create payment session
+provider --> api : signed result
+worker --> provider : refund with key
+worker --> courier : request delivery with a dispatch key
+
+legend bottom
+  Person = user role   Rectangle = software unit
+  Outer box = system boundary   Cylinder = persistent data
+  Cloud = external provider   Solid arrow = request or data
+  Dotted arrow = browser redirect
+endlegend
+
+@enduml

@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="793px" preserveAspectRatio="none" style="width:1753px;height:793px;background:#FFFFFF;" version="1.1" viewBox="0 0 1753 793" width="1753px" zoomAndPan="magnify">
+<title>Online Tickets architecture map</title>
+<defs/>
+<g>
+<text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="253.0459" x="743.2532" y="22.9951">Online Tickets architecture map</text>
+<g id="cluster_Online Tickets">
+<rect fill="none" height="503" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:1.0;" width="976" x="7" y="178.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="112.2803" x="438.8599" y="193.292">Online Tickets</text>
+</g>
+<g id="elem_web">
+<rect fill="#F1F1F1" height="52.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="299.7402" x="608" y="213.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="123.9287" x="618" y="236.292">Browser interface</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="279.7402" x="618" y="252.5889">Programme, checkout and staff screens</text>
+</g>
+<g id="elem_api">
+<rect fill="#F1F1F1" height="52.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="287.7568" x="439" y="343.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="57.9414" x="449" y="366.292">Web API</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="267.7568" x="449" y="382.5889">Sign-in checks and payment callbacks</text>
+</g>
+<g id="elem_catalogue">
+<rect fill="#F1F1F1" height="52.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="212.7939" x="211.5" y="473.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="71.251" x="221.5" y="496.292">Catalogue</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="192.7939" x="221.5" y="512.5889">Events, sessions and prices</text>
+</g>
+<g id="elem_accounts">
+<rect fill="#F1F1F1" height="52.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="153.4238" x="23.5" y="473.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="64.0664" x="33.5" y="496.292">Accounts</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="133.4238" x="33.5" y="512.5889">Accounts and roles</text>
+</g>
+<g id="elem_orders">
+<rect fill="#F1F1F1" height="52.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="245.7363" x="460" y="473.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="149.1943" x="470" y="496.292">Orders and inventory</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="225.7363" x="470" y="512.5889">Bookings, payments and history</text>
+</g>
+<g id="elem_worker">
+<rect fill="#F1F1F1" height="52.5938" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="224.9619" x="741.5" y="473.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="122.835" x="751.5" y="496.292">Fulfilment worker</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="204.9619" x="751.5" y="512.5889">Courier requests and refunds</text>
+</g>
+<g id="elem_db">
+<path d="M170,613.2969 C170,603.2969 321.2202,603.2969 321.2202,603.2969 C321.2202,603.2969 472.4404,603.2969 472.4404,613.2969 L472.4404,654.8906 C472.4404,664.8906 321.2202,664.8906 321.2202,664.8906 C321.2202,664.8906 170,664.8906 170,654.8906 L170,613.2969 " fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;"/>
+<path d="M170,613.2969 C170,623.2969 321.2202,623.2969 321.2202,623.2969 C321.2202,623.2969 472.4404,623.2969 472.4404,613.2969 " fill="none" style="stroke:#181818;stroke-width:0.5;"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="80.7529" x="180" y="640.292">PostgreSQL</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="282.4404" x="180" y="656.5889">Catalogue, orders and pending requests</text>
+</g>
+<g id="elem_visitor">
+<ellipse cx="653.1328" cy="61.3059" fill="#F1F1F1" rx="15.509" ry="15.509" style="stroke:#181818;stroke-width:0.5;"/>
+<rect fill="#F1F1F1" height="36.2969" rx="15.509" ry="15.509" style="stroke:#181818;stroke-width:0.5;" width="150.2656" x="578" y="76.8149"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="130.2656" x="588" y="99.81">Guest or customer</text>
+</g>
+<g id="elem_staff">
+<ellipse cx="864.1255" cy="61.3341" fill="#F1F1F1" rx="18.0372" ry="18.0372" style="stroke:#181818;stroke-width:0.5;"/>
+<rect fill="#F1F1F1" height="36.2969" rx="18.0372" ry="18.0372" style="stroke:#181818;stroke-width:0.5;" width="203.251" x="762.5" y="79.3714"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="183.251" x="772.5" y="102.3665">Cashier or event manager</text>
+</g>
+<g id="elem_provider">
+<path d="M1443.6131,619.6134 C1447.9881,614.3834 1453.144,613.9432 1456.7694,620.4534 C1460.6802,612.0743 1466.0329,612.991 1471.7868,618.4538 C1475.7269,612.1775 1480.9308,613.1769 1483.9222,619.3766 C1488.096,611.3883 1495.218,612.6119 1499.2766,619.4955 C1502.0517,612.7407 1507.3332,611.4607 1512.5825,616.7657 C1517.6798,609.9164 1521.841,611.0428 1526.3751,617.3559 C1529.8708,609.0131 1536.9074,608.8991 1541.3044,616.5127 C1544.4674,610.9345 1550.5267,611.721 1553.4719,616.7623 C1558.6894,609.4149 1565.3221,611.8825 1568.8974,618.5676 C1572.7599,613.9885 1577.7715,613.415 1580.566,619.7132 C1586.109,611.2002 1590.9409,611.6743 1596.563,619.6364 C1600.4841,613.2761 1606.26,613.7333 1609.7826,620.0519 C1613.1781,613.8465 1619.1876,613.5766 1622.9387,619.6716 C1628.0944,612.8698 1631.9859,614.8316 1636.0416,620.8001 C1645.039,622.9346 1646.8272,628.7779 1640.6378,635.6218 C1647.8394,641.5246 1645.6639,647.8241 1637.9241,651.1088 C1635.527,659.2013 1629.0533,659.7153 1624.2444,653.3984 C1620.4194,661.6802 1614.4202,662.5416 1609.1564,654.7488 C1606.5557,661.6722 1600.7702,662.4335 1596.5301,656.3388 C1591.9933,664.0762 1584.7799,663.7 1580.7384,655.8374 C1577.9025,662.5494 1572.2053,663.7438 1567.1071,658.3942 C1564.2906,664.3883 1559.8325,664.7195 1555.4424,660.1284 C1551.1462,668.5685 1545.0829,666.6903 1540.1893,660.7626 C1536.5409,666.8301 1531.1726,666.973 1527.4964,660.7915 C1522.1634,667.0247 1515.918,666.192 1512.8387,658.4309 C1507.9527,666.1982 1502.0833,664.0794 1497.7779,657.8079 C1492.8499,662.8501 1489.5244,661.1374 1486.5231,655.7322 C1481.4576,661.7406 1475.6973,661.699 1472.6408,653.736 C1467.2903,660.6412 1460.9372,659.6707 1457.99,651.4137 C1452.5307,658.4749 1448.015,656.7057 1443.9131,650.0233 C1432.344,651.0104 1428.3251,645.4195 1432.1285,634.6345 C1429.0348,625.4724 1432.8133,618.1531 1443.6131,619.6134 " fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="179.2793" x="1449.5" y="639.292">Hosted payment provider</text>
+</g>
+<g id="elem_courier">
+<path d="M1137.4317,621.0706 C1141.3467,614.9097 1145.0638,615.5182 1149.3476,620.6824 C1151.8328,613.8774 1158.5854,612.6312 1163.3527,618.0725 C1167.3781,613.0972 1171.2753,614.2485 1173.8539,619.5507 C1177.1028,613.0351 1183.0534,612.7253 1187.7661,617.7923 C1190.6811,612.7451 1195.7475,612.46 1199.2093,617.1497 C1203.414,612.336 1209.3331,612.0036 1211.8519,618.9605 C1214.7743,613.4 1220.1248,613.6152 1222.9056,619.1022 C1226.5763,614.3544 1230.2589,613.191 1234.3155,618.6717 C1238.7238,613.0526 1243.8252,614.2291 1246.6116,620.3677 C1250.7494,613.9676 1256.0824,615.3828 1259.2961,621.318 C1266.8945,623.1068 1269.518,630.02 1263.9157,635.9706 C1269.6686,641.7932 1267.777,649.2789 1259.605,651.1459 C1256.5796,656.1306 1251.6541,655.9661 1248.3007,651.54 C1245.1786,657.3011 1240.8969,658.1222 1236.1795,653.3812 C1233.897,660.4257 1227.0723,661.0235 1222.4917,655.9845 C1220.2106,661.4129 1214.8425,664.0111 1210.5916,658.041 C1207.5138,663.7217 1202.1805,664.3572 1198.2845,658.949 C1194.7057,663.4316 1190.4195,664.2006 1187.4813,658.2835 C1181.8052,663.8663 1177.2506,661.6315 1174.9745,654.8455 C1170.845,659.4526 1165.57,659.5817 1162.8421,653.2858 C1159.0958,659.334 1153.418,658.3224 1151.0122,652.0036 C1146.0759,657.2809 1140.8819,657.8342 1137.1236,650.6868 C1126.3522,651.2304 1122.7676,643.4363 1128.5025,634.9419 C1124.0656,626.6156 1127.8773,620.3905 1137.4317,621.0706 " fill="#F1F1F1" style="stroke:#181818;stroke-width:0.5;"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="107.6318" x="1144" y="639.292">Courier partner</text>
+</g>
+<g id="link_visitor_web">
+<path d="M669.86,112.8769 C678.13,128.1869 688.56,146.4969 699,162.2969 C710.65,179.9269 721.372,194.0595 733.062,208.6095 " fill="none" id="visitor-to-web" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="736.82,213.2869,734.3013,203.7655,733.6884,209.3891,728.0648,208.7761,736.82,213.2869" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="120.4976" x="700" y="158.3638">select and reserve</text>
+</g>
+<g id="link_staff_web">
+<path d="M849.89,115.3469 C843.22,130.3169 834.61,147.6769 825,162.2969 C813.07,180.4369 801.2497,194.4353 787.9097,208.6253 " fill="none" id="staff-to-web" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="783.8,212.9969,792.8789,209.1793,787.2247,209.3539,787.0502,203.6998,783.8,212.9969" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="205.918" x="834" y="158.3638">maintain schedule, accept cash</text>
+</g>
+<g id="link_web_api">
+<path d="M723.01,266.3969 C692.48,288.7169 653.2833,317.3953 622.7733,339.7053 " fill="none" id="web-to-api" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="617.93,343.2469,627.556,341.1634,621.9661,340.2956,622.8339,334.7057,617.93,343.2469" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="102.356" x="681" y="309.3638">HTTPS requests</text>
+</g>
+<g id="link_api_catalogue">
+<path d="M457.69,396.3269 C433.95,403.9769 409.99,413.7969 389,426.2969 C368.87,438.2869 354.3343,452.7802 341.3243,468.3702 " fill="none" id="api-to-catalogue" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="337.48,472.9769,346.3176,468.6297,340.6836,469.138,340.1753,463.504,337.48,472.9769" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="184.5073" x="390" y="439.3638">browse and update sessions</text>
+</g>
+<g id="link_api_accounts">
+<path d="M438.65,375.3069 C365.01,381.6469 275.33,395.7169 200,426.2969 C172.98,437.2669 151.0069,453.1455 132.0769,469.2755 " fill="none" id="api-to-accounts" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="127.51,473.1669,136.9547,470.3744,131.3158,469.924,131.7661,464.2851,127.51,473.1669" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="156.1968" x="201" y="439.3638">check identity and roles</text>
+</g>
+<g id="link_api_orders">
+<path d="M583,396.3969 C583,418.7169 583,444.9369 583,467.2469 " fill="none" id="api-to-orders" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="583,473.2469,587,464.2469,583,468.2469,579,464.2469,583,473.2469" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="172.3198" x="584" y="439.3638">book, pay and view orders</text>
+</g>
+<g id="link_catalogue_db">
+<path d="M245.81,526.3269 C224.76,538.1369 210.02,553.9069 221,573.2969 C227.78,585.2769 233.1129,591.6742 244.4829,599.6742 " fill="none" id="catalogue-to-db" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="249.39,603.1269,244.3312,594.6765,245.3008,600.2497,239.7276,601.2193,249.39,603.1269" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="153.6196" x="222" y="569.3638">programme and pricing</text>
+</g>
+<g id="link_accounts_db">
+<path d="M84.71,526.5869 C77.99,541.5869 73.71,560.0769 84,573.2969 C96.12,588.8669 124.8789,599.6751 164.0089,608.8651 " fill="none" id="accounts-to-db" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="169.85,610.2369,162.0029,604.2851,164.9824,609.0937,160.1738,612.0732,169.85,610.2369" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="124.6934" x="85" y="569.3638">identities and roles</text>
+</g>
+<g id="link_orders_db">
+<path d="M486.44,526.3369 C462.7,534.3669 437.84,544.3369 416,556.2969 C392.91,568.9369 374.3788,583.4044 356.7888,599.0844 " fill="none" id="orders-to-db" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="352.31,603.0769,361.6899,600.074,356.0424,599.7498,356.3666,594.1022,352.31,603.0769" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="240.1128" x="417" y="569.3638">reserve tickets and record payments</text>
+</g>
+<g id="link_worker_db">
+<path d="M777.25,526.3969 C751.82,535.3269 723.51,545.7669 698,556.2969 C681.64,563.0469 678.86,567.9369 662,573.2969 C601.13,592.6369 537.9789,605.3358 477.9889,614.6558 " fill="none" id="worker-to-db" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="472.06,615.5769,481.5674,618.1478,477.0007,614.8093,480.3392,610.2426,472.06,615.5769" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="258.2671" x="699" y="569.3638">read pending requests and save results</text>
+</g>
+<g id="link_web_provider">
+<path d="M908.06,259.2769 C1131.74,290.2469 1535.59,360.5669 1622,473.2969 C1656.27,518.0069 1605.7601,574.9224 1570.1101,607.1624 " fill="none" id="web-to-provider" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/>
+<polygon fill="#181818" points="1565.66,611.1869,1575.0182,608.1169,1569.3684,607.8332,1569.6522,602.1834,1565.66,611.1869" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="156.5522" x="1589" y="439.3638">open the payment page</text>
+</g>
+<g id="link_orders_provider">
+<path d="M706.36,523.4969 C712.32,524.4769 718.22,525.4069 724,526.2969 C829.38,542.4569 860.37,524.0969 962,556.2969 C977.35,561.1569 978.59,568.6069 994,573.2969 C1118.38,611.1669 1155.77,589.0069 1285,603.2969 C1334.1,608.7269 1382.5323,614.3956 1428.3523,619.8656 " fill="none" id="orders-to-provider" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="1434.31,620.5769,1425.8476,615.5382,1429.3453,619.9842,1424.8993,623.4818,1434.31,620.5769" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="155.8477" x="995" y="569.3638">create payment session</text>
+</g>
+<g id="link_provider_api">
+<path d="M1557.46,610.9969 C1568.85,594.4069 1579.02,571.9969 1566,556.2969 C1461.12,429.7769 980.0921,389.2552 733.2421,376.5552 " fill="none" id="provider-to-api" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="727.25,376.2469,736.0326,380.704,732.2434,376.5038,736.4436,372.7146,727.25,376.2469" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="84.3223" x="1529" y="504.3638">signed result</text>
+</g>
+<g id="link_worker_provider">
+<path d="M966.66,505.5469 C1107.24,512.5569 1339.02,528.0169 1420,556.2969 C1455.08,568.5469 1485.4746,589.4141 1508.3646,607.5241 " fill="none" id="worker-to-provider" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="1513.07,611.2469,1508.4938,602.5257,1509.1488,608.1445,1503.53,608.7996,1513.07,611.2469" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="101.7148" x="1456" y="569.3638">refund with key</text>
+</g>
+<g id="link_worker_courier">
+<path d="M966.52,510.7769 C1040.42,519.2769 1128.8,533.7669 1159,556.2969 C1176.9,569.6469 1185.3959,587.8152 1190.8559,605.4552 " fill="none" id="worker-to-courier" style="stroke:#181818;stroke-width:1.0;"/>
+<polygon fill="#181818" points="1192.63,611.1869,1193.79,601.4066,1191.1516,606.4104,1186.1477,603.772,1192.63,611.1869" style="stroke:#181818;stroke-width:1.0;"/>
+<text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="236.6724" x="1175" y="569.3638">request delivery with a dispatch key</text>
+</g>
+<rect fill="none" height="75.1875" id="_legend" rx="7.5" ry="7.5" style="stroke:#000000;stroke-width:1.0;" width="420.4707" x="659.5408" y="698.2969"/>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="326.5869" x="664.5408" y="716.292">Person = user role   Rectangle = software unit</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="410.4707" x="664.5408" y="732.5889">Outer box = system boundary   Cylinder = persistent data</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="402.7461" x="664.5408" y="748.8857">Cloud = external provider   Solid arrow = request or data</text>
+<text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="228.4844" x="664.5408" y="765.1826">Dotted arrow = browser redirect</text>
+</g></svg>

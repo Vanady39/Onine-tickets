@@ -1,0 +1,39 @@
+@startuml
+skinparam backgroundColor white
+title Payment attempt states
+hide empty description
+
+state Created
+state "Awaiting result" as Awaiting
+state Declined
+state Applied
+state "Refund pending" as Pending
+state Refunded
+state "Closed without charge" as Closed
+
+[*] --> Created : / save attempt ID and amount
+Created --> Created : Timeout [order still eligible]\n/ retry session creation with the same key
+Created --> Awaiting : Hosted session created\n/ save the reference and return the payment URL
+Created --> Closed : Order can no longer be paid [provider confirms no charge is possible]\n/ retain attempt for audit
+Awaiting --> Declined : Valid decline\n/ close the attempt and keep any valid ticket hold
+Awaiting --> Applied : Verified payment [eligible order, no previous payment]\n/ record payment, issue tickets and save any courier request
+Awaiting --> Pending : Verified charge [order expired, cancelled or already paid]\n/ save one refund request for the charge
+Pending --> Pending : Retryable refund failure\n/ keep the request and retry with its key
+Pending --> Refunded : Provider confirms refund\n/ save refund reference and close the request
+
+Closed --> [*] : Confirmed no charge
+Declined --> [*] : Attempt closed
+Applied --> [*] : Attempt recorded as winner
+Refunded --> [*] : Refund complete
+
+note right of Awaiting
+  Check late charges even after the order closes.
+  Ignore invalid results. Check with the provider
+  before closing an attempt with an uncertain outcome.
+end note
+note right of Applied
+  Duplicate events return the saved result.
+  A new checkout attempt gets its own ID.
+end note
+
+@enduml

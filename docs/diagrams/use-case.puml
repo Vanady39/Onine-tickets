@@ -1,147 +1,78 @@
-@startuml use-case
-' Online Tickets — UML use case diagram (Lab 5)
-' Conventions: association = plain line (actor — use case);
-' include = base ..> included; extend = arrow from extending to base (condition in brackets);
-' generalization = arrow from child to parent; italic name = abstract use case or actor.
-' Extend arrows are written right-to-left (A <.. B) only to steer the layout;
-' the arrowhead, and so the UML meaning, is unchanged.
+@startuml
+skinparam backgroundColor white
+title Online Tickets use cases
 left to right direction
 skinparam packageStyle rectangle
-skinparam actorStyle awesome
 skinparam shadowing false
-skinparam defaultFontSize 13
-skinparam ArrowColor #333333
-skinparam usecase {
-  BackgroundColor #FDFDFD
-  BorderColor #444444
-}
-skinparam rectangle {
-  BorderColor #222222
-}
 
-title Online Tickets — Use Case Diagram
-
-' ---------- actors on the left: customers and timer
-actor "Loyal Customer" as Loyal
-actor "Customer" as Customer
-actor "Guest" as Guest
-actor "Scheduler" as Clock <<timer>>
+actor Guest
+actor Customer
+actor "Loyal customer" as Loyal
+actor Cashier
+actor "Event manager" as Manager
+actor "Payment provider" as PaymentProvider
+actor "Courier service" as Courier
 
 rectangle "Online Tickets" {
-
-  package "Catalogue" {
-    usecase UC01 as "Browse Programme
-    --
-    extension points:
-    date filter"
-    usecase "Filter Programme by Date" as UC02
-    usecase "View Event Details" as UC03
-    usecase "View Session Seat Map" as UC04
+  package "Programme" {
+    usecase "UC01 Browse programme\n--\nExtension point: filter selection" as Browse
+    usecase "UC02 Filter programme" as Filter
+    usecase "UC03 View session and prices" as View
+    usecase "UC17 Maintain sessions and prices" as Maintain
   }
 
-  package "Accounts" {
-    usecase "Register" as UC05
-    usecase "Sign In" as UC06
-    usecase "View Profile and Purchase History" as UC07
+  package "Checkout and booking" {
+    usecase "UC04 Sign in" as SignIn
+    usecase "UC05 Prepare checkout\n--\nExtension point: exhibition extras" as Prepare
+    usecase "UC06 Select exhibition extras" as Extras
+    usecase "UC07 Reserve tickets and get a code" as Book
+    usecase "UC08 Reserve multiple events" as Multi
+    usecase "UC09 View order history" as History
+    usecase "UC10 Cancel unpaid order" as Cancel
+    usecase "UC16 Buy tickets now" as BuyNow
   }
 
-  package "Ordering & Booking" {
-    usecase UC08 as "Buy Tickets
-    --
-    extension points:
-    add-on selection"
-    usecase "Buy Season Ticket" as UC09
-    usecase "Select Seats" as UC10
-    usecase "Check Ticket Limit" as UC11
-    usecase "Add Exhibition Add-on" as UC12
-    usecase "Choose Delivery Option" as UC13
-    usecase "Confirm Purchase" as UC14
-    usecase "//Pay for Order//" as UC15
-    usecase UC16 as "Pay by Card
-    --
-    extension points:
-    payment confirmed"
-    usecase "Pay Cash at Box Office" as UC17
-    usecase "Request Courier Delivery" as UC18
-    usecase "Book Tickets" as UC19
-    usecase "Pay for Booking Online" as UC20
-    usecase "Cancel Booking" as UC21
-    usecase "Expire Unpaid Bookings" as UC22
-    usecase "Request Refund" as UC28
-  }
-
-  package "Back Office" {
-    usecase "Find Booking by Code" as UC23
-    usecase "Manage Events" as UC24
-    usecase "Schedule Session and Set Prices" as UC25
-    usecase "Manage Venues and Seat Maps" as UC26
-    usecase "View Sales Report" as UC27
+  package "Payment and fulfilment" {
+    usecase "UC11 Pay for an order\n--\nExtension point: committed payment" as Pay
+    usecase "UC12 Pay by card" as Card
+    usecase "UC13 Pay cash for a booking" as Cash
+    usecase "UC18 Sell walk-up tickets for cash" as WalkUp
+    usecase "UC14 Find booking by code" as Find
+    usecase "UC15 Request courier dispatch" as Dispatch
   }
 }
 
-' ---------- actors on the right: staff and external systems
-actor "Cashier" as Cashier
-actor "Event Manager" as Manager
-actor "Administrator" as Admin
-actor "//Staff Member//" as Staff
-actor "Payment Provider" as PSP <<external system>>
-actor "Courier Service" as Courier <<external system>>
-
-' ---------- generalization of actors (child --|> parent)
+Guest -- Browse
+Guest -- View
+Guest -- SignIn
+Manager -- Maintain
+Customer -- Browse
+Customer -- View
+Customer -- Book
+Customer -- BuyNow
+Customer -- History
+Customer -- Cancel
+Customer -- Card
+Loyal -- Multi
 Loyal --|> Customer
-Customer --|> Guest
-Cashier --|> Staff
-Manager --|> Staff
-Admin --|> Staff
+Cash -- Cashier
+WalkUp -- Cashier
+Find -- Cashier
+Card -- PaymentProvider
+Dispatch -- Courier
 
-' ---------- associations: primary actors (left)
-Guest -- UC01
-Guest -- UC03
-Guest -- UC04
-Guest -- UC05
-Guest -- UC06
-Customer -- UC07
-Customer -- UC08
-Customer -- UC19
-Customer -- UC20
-Customer -- UC21
-Customer -- UC28
-Loyal -- UC09
-Clock -- UC22
+Filter ..> Browse : <<extend>>\n[filter chosen]
+Extras ..> Prepare : <<extend>>\n[exhibition extras selected]
 
-' ---------- associations: staff and secondary actors (right)
-UC06 -- Staff
-UC23 -- Cashier
-UC17 -- Cashier
-UC24 -- Manager
-UC25 -- Manager
-UC27 -- Manager
-UC26 -- Admin
-UC16 -- PSP
-UC28 -- PSP
-UC18 -- Courier
+Book ..> Prepare : <<include>>
+BuyNow ..> Prepare : <<include>>
+BuyNow ..> Card : <<include>>
+Cash ..> Find : <<include>>
 
-' ---------- include (base ..> included)
-UC08 ..> UC10 : <<include>>
-UC08 ..> UC11 : <<include>>
-UC08 ..> UC13 : <<include>>
-UC08 ..> UC14 : <<include>>
-UC08 ..> UC16 : <<include>>
-UC19 ..> UC10 : <<include>>
-UC19 ..> UC11 : <<include>>
-UC19 ..> UC13 : <<include>>
-UC19 ..> UC14 : <<include>>
-UC20 ..> UC16 : <<include>>
-UC17 ..> UC23 : <<include>>
-
-' ---------- extend (arrow from extending to base)
-UC01 <.. UC02 : <<extend>>\n[date range entered]
-UC08 <.. UC12 : <<extend>>\n[exhibition session]
-UC16 <.. UC18 : <<extend>>\n[order has courier delivery]
-
-' ---------- generalization of use cases (arrow from child to parent)
-UC09 --|> UC08
-UC16 --|> UC15
-UC17 --|> UC15
+Multi --|> Book
+Card --|> Pay
+Cash --|> Pay
+WalkUp --|> Pay
+Dispatch ..> Pay : <<extend>>\n[paid and courier selected]
 
 @enduml

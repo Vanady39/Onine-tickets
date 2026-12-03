@@ -1,0 +1,33 @@
+@startuml
+title Ticket states
+hide empty description
+skinparam backgroundColor white
+
+state "Allocation mode" as Mode <<choice>>
+state "Held for card checkout" as Held
+state "Reserved by booking" as Reserved
+state Issued
+state Released
+
+[*] --> Mode
+Mode --> Held : [valid card checkout]\n/ hold the ticket
+Mode --> Reserved : [valid booking]\n/ reserve the ticket through the cutoff
+Mode --> Issued : [valid walk-up cash]\n/ assign and issue the ticket
+
+Held --> Held : Decline [hold valid]\n/ keep the ticket
+Reserved --> Reserved : Decline [booking valid]\n/ keep the ticket
+Held --> Issued : Accepted card\n/ show paid ticket code
+Reserved --> Issued : Accepted card or cash\n/ show paid ticket code
+Held --> Released : Cancel or reach holdEnd\n/ release the ticket
+Reserved --> Released : Cancel or pass cutoff\n/ release the ticket
+
+Issued --> [*]
+Released --> [*]
+
+legend bottom
+  Keep the quoted price when assigning the ticket.
+  History shows issued and released tickets.
+  Show the admission code once payment issues the ticket.
+endlegend
+
+@enduml
